@@ -20,3 +20,35 @@ isInstructor = false;
 // let hobbies: null; // We typically DON'T assign type 'null'
 // hobbies = 12;
 // Instead we use types 'null' & 'undefined' in a slightly different way
+
+/**
+ * More complex types
+ */
+
+let hobbies: string[]; // This tells TypeScript that we want an array of strings in hobbies
+let nums: number[];
+let booleans: boolean[];
+
+hobbies = ["Sports", "Cooking"];
+
+// let person: any; // fallback type which we should NOT use it
+
+let person: {
+  // object type defenition
+  name: string;
+  age: number;
+};
+
+person = {
+  name: "Max",
+  age: 32,
+};
+
+// person = {
+//   isEmployee: true,
+// };
+
+let people: {
+  name: string;
+  age: number;
+}[]; // This tells TypeScript that people is an array of such an object
