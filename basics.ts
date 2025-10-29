@@ -53,6 +53,16 @@ let people: {
   age: number;
 }[]; // This tells TypeScript that people is an array of such an object
 
-// Type inference
+/**
+ * Type inference
+ */
 let course = "React - The Complete Guide";
 // course = 12345;
+
+/**
+ * Union type
+ */
+let course2: string | number = "React - The Complete Guide";
+course2 = 12345;
+
+let userName2: string | string[];
