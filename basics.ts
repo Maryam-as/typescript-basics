@@ -68,3 +68,14 @@ let course2: string | number = "React - The Complete Guide";
 course2 = 12345;
 
 let userName2: string | string[];
+
+/**
+ * Functions & types
+ */
+function add(a: number, b: number) {
+  return a + b; // return type is inferred as number
+}
+
+function printOutput(value: any) {
+  console.log(value); // return type is void since the function doesn't return a value
+}
