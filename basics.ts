@@ -33,11 +33,16 @@ hobbies = ["Sports", "Cooking"];
 
 // let person: any; // fallback type which we should NOT use it
 
-let person: {
+/**
+ * Type aliases
+ */
+type Person = {
   // object type defenition
   name: string;
   age: number;
 };
+
+let person: Person;
 
 person = {
   name: "Max",
@@ -48,10 +53,7 @@ person = {
 //   isEmployee: true,
 // };
 
-let people: {
-  name: string;
-  age: number;
-}[]; // This tells TypeScript that people is an array of such an object
+let people: Person[]; // This tells TypeScript that people is an array of such an object
 
 /**
  * Type inference
