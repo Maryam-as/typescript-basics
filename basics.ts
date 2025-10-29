@@ -52,3 +52,7 @@ let people: {
   name: string;
   age: number;
 }[]; // This tells TypeScript that people is an array of such an object
+
+// Type inference
+let course = "React - The Complete Guide";
+// course = 12345;
